@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="logo.png" width="420" alt="Cyber-Salazar Enterprises">
+</p>
+
+<p align="center">
   <strong>Rafael Salazar</strong><br>
   Founder & CEO, CyberSage Technologies · Los Angeles
 </p>
