@@ -1,21 +1,33 @@
-# Rafael Salazar
+<p align="center">
+  <strong>Rafael Salazar</strong><br>
+  Founder & CEO, CyberSage Technologies · Los Angeles
+</p>
 
-**Founder & CEO, CyberSage Technologies** · Los Angeles, CA
+<p align="center">
+  I build serious software and ship it. Local-first, private by design,<br>
+  measured instead of marketed.
+</p>
 
-I build serious software and ship it. At CyberSage Technologies our flagship work is **SovereigNVRAM**, a universal firmware abstraction platform.
+<p align="center">
+  <a href="https://cybersalazar.com"><img alt="Website" src="https://img.shields.io/badge/cybersalazar.com-1C1C1C?style=flat&labelColor=080808"></a>
+  <a href="https://linktr.ee/CyberSalazar"><img alt="Links" src="https://img.shields.io/badge/all_links-1C1C1C?style=flat&labelColor=080808"></a>
+  <a href="https://instagram.com/rafse7en"><img alt="Instagram" src="https://img.shields.io/badge/@rafse7en-1C1C1C?style=flat&labelColor=080808&logo=instagram&logoColor=white"></a>
+</p>
 
-## Featured projects
+## Shipping now
 
-- **[White Rabbit Mini](https://github.com/Rafse7en/white-rabbit-mini)** — a local-first agentic Chrome extension. An AI agent that works inside your browser, on your machine, under your control. Minimal by design.
-- **[Postmaster](https://github.com/Rafse7en/postmaster)** — a local mastering studio: a dependency-free Python server driving FFmpeg. Loudness targeting, EQ, dynamics, and true-peak delivery exports in WAV, FLAC, MP3, AAC, and Opus, with spectral repaint through a local ACE-Step Turbo service. Your audio never leaves your machine.
-- **[Chameleon](https://github.com/Rafse7en/chameleon)** — CyberSage computer-vision research: an adaptive vision engine and its defensive counterpart, published as an experimental tool with its limits stated up front.
+- **[Cyber Image Downloader](https://github.com/Rafse7en/cyber-image-downloader)** — free Chrome extension to download all images from any web page in one click. Gallery preview, single ZIP, or Downloads folder. Also Brave and Edge.
+- **[Sage Witness](https://github.com/Rafse7en/sage-witness)** — memory for AI agents that shows its receipts. Every claim carries its source, confidence, and contradictions. MIT, MCP, on PyPI.
+- **[White Rabbit Mini](https://github.com/Rafse7en/white-rabbit-mini)** — local-first agentic Chrome extension. An agent inside your browser, on your machine, under your control. Live on the Chrome Web Store.
+- **[Postmaster](https://github.com/Rafse7en/postmaster)** — local audio mastering with measured LUFS and true peak. Dependency-free Python driving FFmpeg, spectral repaint through a local ACE-Step service.
+- **[Chameleon](https://github.com/Rafse7en/chameleon)** — experimental local image protection. Metadata removal, perturbation, face-region defense, measured verification.
+
+Flagship work at CyberSage Technologies is **SovereigNVRAM**, a universal firmware control layer.
 
 ## Principles
 
 - Working software over demos. If it is published here, it runs.
-- Honest scope. What a tool does not do is written down next to what it does.
+- Local and private by default. Your data stays on your machine.
+- Measured results, stated plainly. Successful projects first.
 
-## Elsewhere
-
-- Instagram: [@rafse7en](https://instagram.com/rafse7en)
-- Contact: [tinyurl.com/CyberSalazar](https://tinyurl.com/CyberSalazar)
+Former Sony Music recording artist. Music and code are one system: frequency is code, strings are chips.
