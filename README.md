@@ -20,6 +20,8 @@
 
 ## Shipping now
 
+- **[Blackwell llama.cpp Kit](https://github.com/Rafse7en/blackwell-llama-cpp-kit)** — Blackwell sm_120a CUDA kernel patch and inference toolkit for llama.cpp. Measured 5.1 to 7.9% faster decode than LM Studio 2.91.0 head to head, DFlash speculative decoding, regression guard, soak test, GGUF manager.
+- **[Cyber-Code](https://github.com/Rafse7en/cyber-code)** — local-first desktop coding agent. Local models or any API, MCP tools, parallel subagents, safety rules. Runs on your machine.
 - **[Cyber Image Downloader](https://github.com/Rafse7en/cyber-image-downloader)** — free Chrome extension to download all images from any web page in one click. Gallery preview, single ZIP, or Downloads folder. Also Brave and Edge.
 - **[Sage Witness](https://github.com/Rafse7en/sage-witness)** — memory for AI agents that shows its receipts. Every claim carries its source, confidence, and contradictions. MIT, MCP, on PyPI.
 - **[White Rabbit Mini](https://github.com/Rafse7en/white-rabbit-mini)** — local-first agentic Chrome extension. An agent inside your browser, on your machine, under your control. Live on the Chrome Web Store.
